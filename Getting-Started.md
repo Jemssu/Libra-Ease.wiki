@@ -8,7 +8,7 @@
 
 ### Adding a New Book
 1. Click on the Add Icon.
-<br>![image](https://github.com/Jemssu/Libra-Ease/assets/120952619/1a389196-4d46-4306-a2c4-7d3204b3156c)
+<br>![image](https://github.com/Jemssu/Libra-Ease/assets/120952619/46a095b8-8abd-490f-bcfc-8e49b6049622)
 2. Fill in the following Details:
    - Book ID: Generated<br>_(Note: This is automatically generated; Modify the Source Code for Modifications.)_
    - Title: Book Title
@@ -21,7 +21,7 @@
 
 ### Saving a Book
 1. Click on the Save Icon.
-<br>![image](https://github.com/Jemssu/Libra-Ease/assets/120952619/4f15c01c-6015-43b3-aee6-7f77041138a7)
+<br>![image](https://github.com/Jemssu/Libra-Ease/assets/120952619/d02badd7-c7a4-4a4c-9c76-197fa94545e2)
 > In case of Errors, It will Automatically Display the [**Missing / Required Fields**.](https://github.com/Jemssu/Libra-Ease/wiki/Getting-Started/_edit#missing-fields).
 
 ### Editing a Book
