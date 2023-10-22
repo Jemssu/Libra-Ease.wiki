@@ -2,6 +2,8 @@
 
 **We're thrilled to have you join our library management platform. Libra-Ease is designed to make your library experience as smooth as possible, whether you're a librarian or a book enthusiast. With Libra-Ease, you can effortlessly manage your library resources, explore a world of books, and connect with a community of fellow readers. Our user-friendly features are here to assist you every step of the way. So, get ready to embark on a literary journey like never before. Happy reading! 📚📖**
 
+[**Tutorial Here**](https://github.com/Jemssu/Libra-Ease/wiki/Tutorial)
+
 ***
 
 ### Adding a New Book
